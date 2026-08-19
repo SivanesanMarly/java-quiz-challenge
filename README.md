@@ -10,12 +10,22 @@ progress bar, and styled buttons.
 
 ## Preview
 
-> The image below is a design mockup of the app's layout and color scheme
+> The images below are design mockups of the app's layout and color scheme
 > (generated to illustrate the UI, since Swing apps can't be rendered as a
-> static image without a display). Replace it with a real screenshot taken
-> on your machine — see [Adding a real screenshot](#adding-a-real-screenshot).
+> static image without a display). Replace them with real screenshots taken
+> on your machine — see [Adding real screenshots](#adding-real-screenshots).
 
-![Java Quiz Challenge UI preview](docs/images/ui_preview.png)
+**Question screen**
+
+![Question screen](docs/images/ui_preview.png)
+
+**Bookmarks panel** — flagged questions can be revisited from the sidebar
+
+![Bookmarks panel](docs/images/bookmarks_panel.png)
+
+**Result dialog** — final score shown after the last question
+
+![Result dialog](docs/images/result_dialog.png)
 
 ## Features
 
@@ -40,7 +50,9 @@ mysqlce/
 ├── testpa.java          # main application (UI + quiz logic)
 ├── docs/
 │   └── images/
-│       └── ui_preview.png
+│       ├── ui_preview.png
+│       ├── bookmarks_panel.png
+│       └── result_dialog.png
 ├── README.md
 └── .gitignore
 ```
@@ -59,20 +71,16 @@ java -cp .:sqlite-jdbc-<version>.jar mysqlce.testpa
 
 > On Windows, replace `:` with `;` in the classpath.
 
-## Adding a real screenshot
+## Adding real screenshots
 
 Once you've run the app locally:
 
-1. Take a screenshot of the running window.
-2. Save it as `docs/images/ui_preview.png` (overwriting the mockup), or add
-   additional images (e.g. `docs/images/bookmarks.png`,
-   `docs/images/result.png`) and reference them here:
-
-   ```markdown
-   ![Question screen](docs/images/ui_preview.png)
-   ![Bookmarks panel](docs/images/bookmarks.png)
-   ![Result dialog](docs/images/result.png)
-   ```
+1. Take screenshots of the running window — the question screen, the
+   bookmarks panel with a couple of bookmarks added, and the result dialog
+   after finishing the quiz.
+2. Save them over the existing files in `docs/images/` using the same names
+   (`ui_preview.png`, `bookmarks_panel.png`, `result_dialog.png`), so the
+   links in this README keep working automatically.
 
 ## How scoring works
 
